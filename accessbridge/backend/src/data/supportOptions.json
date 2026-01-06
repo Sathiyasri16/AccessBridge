@@ -1,0 +1,57 @@
+[
+  {
+    "id": "state_scholarship",
+    "title": "State Education Scholarship",
+    "type": "education_support",
+    "firstStep": "Visit the district education office with income certificate",
+    "documents": ["Income Certificate", "College ID"],
+    "questions": [
+      "Is emergency consideration available?",
+      "What is the processing timeline?"
+    ]
+  },
+  {
+    "id": "college_fee_support",
+    "title": "College Fee Deferment",
+    "type": "education_support",
+    "firstStep": "Meet the college accounts office",
+    "documents": ["Fee receipt", "Explanation letter"],
+    "questions": [
+      "Can fees be paid in installments?",
+      "Are late penalties waivable?"
+    ]
+  },
+  {
+    "id": "medical_aid_scheme",
+    "title": "Government Medical Aid Scheme",
+    "type": "health_support",
+    "firstStep": "Approach the hospital social worker desk",
+    "documents": ["Hospital bills", "Income Certificate"],
+    "questions": [
+      "Is emergency aid available?",
+      "Which treatments are covered?"
+    ]
+  },
+  {
+    "id": "rent_relief_program",
+    "title": "Local Rent Relief Program",
+    "type": "housing_support",
+    "firstStep": "Contact the municipal welfare office",
+    "documents": ["Rental agreement", "Address proof"],
+    "questions": [
+      "Is temporary rent relief possible?",
+      "Are eviction protections available?"
+    ]
+  },
+  {
+    "id": "caregiver_support_service",
+    "title": "Family Caregiver Support Service",
+    "type": "social_support",
+    "firstStep": "Meet the district social welfare officer",
+    "documents": ["Medical records of dependent", "College ID"],
+    "questions": [
+      "Is respite care available?",
+      "Can academic accommodations be requested?"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "patternId": "family_income_shock_student",
+    "supportIds": [
+      "state_scholarship",
+      "college_fee_support"
+    ]
+  },
+  {
+    "patternId": "medical_financial_crisis",
+    "supportIds": [
+      "medical_aid_scheme"
+    ]
+  },
+  {
+    "patternId": "housing_instability",
+    "supportIds": [
+      "rent_relief_program"
+    ]
+  },
+  {
+    "patternId": "caregiver_overload_student",
+    "supportIds": [
+      "caregiver_support_service"
+    ]
+  }
+]

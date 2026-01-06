@@ -1,0 +1,29 @@
+[
+   {
+  "id": "bereavement",
+  "name": "Loss of a Family Member",
+  "description": "You are dealing with the death of a close family member.",
+  "requiredTags": ["death"]
+   },
+
+  {
+    "id": "family_income_shock_student",
+    "requiredTags": ["job_loss", "education_risk"],
+    "description": "Household income loss putting a student’s education at risk"
+  },
+  {
+    "id": "medical_financial_crisis",
+    "requiredTags": ["medical_emergency"],
+    "description": "A medical emergency causing financial and care-related stress"
+  },
+  {
+    "id": "housing_instability",
+    "requiredTags": ["rent_stress"],
+    "description": "Risk of housing instability due to rent or eviction concerns"
+  },
+  {
+    "id": "caregiver_overload_student",
+    "requiredTags": ["caregiver_burden"],
+    "description": "A student managing education alongside family caregiving responsibilities"
+  }
+]
